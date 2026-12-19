@@ -105,6 +105,7 @@
 | **Commix** | Automated command injection tool | [github.com/commixproject/commix](https://github.com/commixproject/commix) |
 | **XSSer** | Automated XSS detection & exploitation | [github.com/epsylon/xsser](https://github.com/epsylon/xsser) |
 | **XSStrike** | Advanced XSS detection suite | [github.com/s0md3v/XSStrike](https://github.com/s0md3v/XSStrike) |
+| **es-chromium** | Free online DOM XSS scanner | [eyalsec.com/tools/es-chromium](https://eyalsec.com/tools/es-chromium) |
 | **NoSQLMap** | NoSQL injection & exploitation | [github.com/codingo/NoSQLMap](https://github.com/codingo/NoSQLMap) |
 | **GraphQLmap** | GraphQL endpoint testing | [github.com/swisskyrepo/GraphQLmap](https://github.com/swisskyrepo/GraphQLmap) |
 | **Arjun** | HTTP parameter discovery | [github.com/s0md3v/Arjun](https://github.com/s0md3v/Arjun) |
